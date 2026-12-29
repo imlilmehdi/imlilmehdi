@@ -18,3 +18,8 @@ Network and systems engineer based in Tehran, Iran. I build hands-on home labs, 
 
 ## Selected projects
 - [Home Lab](https://github.com/imlilmehdi/home-lab) — MikroTik, Linux, KVM/VMware, TrueNAS, Asterisk VoIP and monitoring lab notes
+
+## Selected Projects
+- **[MTP Sentinel AI](https://github.com/imlilmehdi/mtp-sentinel-ai)** — zero-cost, cloud-first cybersecurity assistant I built end-to-end on Cloudflare Workers + Telegram: website assessment, APK/code static analysis, GitHub Actions deep scans, daily CVE digest and CTF training.
+- **[Home Lab](https://github.com/imlilmehdi/home-lab)** — hands-on networking & Linux lab: MikroTik, KVM/VMware, TrueNAS, Asterisk/SIP and monitoring.
+- **Personal AI messaging agent** *(private)* — a personal assistant concept I designed to help reply to messages in my own style; kept private for privacy.
