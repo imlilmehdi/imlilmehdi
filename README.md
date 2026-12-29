@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://mahditorkamanpari.ir"><img src="https://img.shields.io/badge/Website-mahditorkamanpari.ir-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/mehdi-torkaman-pari-059478417/"><img src="https://img.shields.io/badge/LinkedIn-Mehdi_Torkaman_Pari-0e7490?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://t.me/playlists404"><img src="https://img.shields.io/badge/Telegram-@playlists404-14b8a6?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://t.me/Imlilmehdi"><img src="https://img.shields.io/badge/Telegram-@Imlilmehdi-14b8a6?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
 ## 🩵 About me
