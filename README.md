@@ -15,3 +15,6 @@ Network and systems engineer based in Tehran, Iran. I build hands-on home labs, 
 - Website: [mahditorkamanpari.ir](https://mahditorkamanpari.ir)
 - LinkedIn: [Mehdi Torkaman Pari](https://www.linkedin.com/in/mehdi-torkaman-pari-059478417/)
 - Telegram channel: [@playlists404](https://t.me/playlists404)
+
+## Selected projects
+- [Home Lab](https://github.com/imlilmehdi/home-lab) — MikroTik, Linux, KVM/VMware, TrueNAS, Asterisk VoIP and monitoring lab notes
