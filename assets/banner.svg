@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04202b"/><stop offset=".55" stop-color="#073b4c"/><stop offset="1" stop-color="#0a5c6e"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity=".25"><path d="M0 240 L300 150 L600 210 L900 90 L1200 160" fill="none" stroke-width="2"/><path d="M0 270 L350 190 L700 250 L1200 120" fill="none"/></g>
+<g fill="#2dd4bf"><circle cx="300" cy="150" r="6"/><circle cx="600" cy="210" r="6"/><circle cx="900" cy="90" r="6"/></g>
+<text x="70" y="115" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#ffffff">Mehdi Torkaman Pari</text>
+<text x="72" y="162" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="url(#t)">Network Engineer · MikroTik · Linux · VoIP · Security</text>
+<text x="72" y="212" font-family="Consolas,monospace" font-size="20" fill="#a5f3fc">&gt;_ mahditorkamanpari.ir</text>
+</svg>
