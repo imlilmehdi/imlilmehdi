@@ -1,41 +1,36 @@
-<p align="center"><img src="./assets/banner.svg" alt="Mehdi Torkaman Pari — Network, Linux, VoIP, Security" width="100%"/></p>
+<p align="center"><img src="./assets/banner.svg" alt="Mehdi Torkaman Pari — Network Engineer and Infrastructure Specialist" width="100%"/></p>
 
-<p align="center">
-  <a href="https://mahditorkamanpari.ir"><img src="https://img.shields.io/badge/Website-mahditorkamanpari.ir-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://www.linkedin.com/in/mehdi-torkaman-pari-059478417/"><img src="https://img.shields.io/badge/LinkedIn-Mehdi_Torkaman_Pari-0e7490?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://t.me/Imlilmehdi"><img src="https://img.shields.io/badge/Telegram-@Imlilmehdi-14b8a6?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-</p>
+# Mehdi Torkaman Pari
 
-## 🩵 About me
+## Network Engineer & Infrastructure Specialist
 
-Network and systems engineer based in **Tehran, Iran**. I build hands-on home labs, troubleshoot real infrastructure, and document what I learn about networking, Linux, VoIP and security.
+Building and managing network infrastructure, Linux systems, VoIP platforms, and practical software tools.
 
-🌐 **Website:** [mahditorkamanpari.ir](https://mahditorkamanpari.ir)
+I am a network and systems engineer based in Tehran, Iran. My work is hands-on: design and troubleshoot MikroTik networks, administer Linux servers, run VoIP infrastructure, virtualize lab services, and automate the repetitive parts with Python and small, focused tools. Cybersecurity and AI-assisted automation support that infrastructure work; they are not a substitute for understanding the network underneath.
 
-## 🛠️ Focus
+[Website](https://mahditorkamanpari.ir) · [LinkedIn](https://www.linkedin.com/in/mehdi-torkaman-pari-059478417/) · [Telegram](https://t.me/Imlilmehdi)
 
-<p>
-  <img src="https://img.shields.io/badge/MikroTik-0891b2?style=flat-square&logo=mikrotik&logoColor=white" alt="MikroTik"/>
-  <img src="https://img.shields.io/badge/Linux-0e7490?style=flat-square&logo=linux&logoColor=white" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Cisco-155e75?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"/>
-  <img src="https://img.shields.io/badge/Asterisk_VoIP-14b8a6?style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk VoIP"/>
-  <img src="https://img.shields.io/badge/Cloudflare-0d9488?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/Python-0891b2?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Docker-0e7490?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-134e4a?style=flat-square&logo=hackthebox&logoColor=white" alt="Cybersecurity"/>
-</p>
+## Focus
 
-- 🌐 Networking & MikroTik — LAN/WAN, VLAN, VPN, DHCP, DNS, firewall
-- 🐧 Linux system administration — servers, mail, Docker, monitoring
-- ☎️ VoIP / Asterisk / SIP — FreePBX, Issabel, trunks, call centers
-- 🛡️ IT support & infrastructure, cybersecurity learning & CTF practice
+- **Network engineering** — MikroTik RouterOS, VLANs, routing, NAT, firewall policy, DNS, DHCP and VPN
+- **Linux & server administration** — systemd, journald, SSH, monitoring, backup and recovery
+- **VoIP infrastructure** — Asterisk, FreePBX, Issabel, SIP trunks, extensions and call-flow troubleshooting
+- **Virtualization & home lab** — KVM, VMware, TrueNAS and segmented lab services
+- **Security & automation** — practical cybersecurity tooling, Python, Cloudflare Workers and AI-assisted workflows
 
-## 🚀 Selected Projects
+## Selected projects
 
-- **[MTP Sentinel AI](https://github.com/imlilmehdi/mtp-sentinel-ai)** — zero-cost, cloud-first cybersecurity assistant I built end-to-end on Cloudflare Workers + Telegram: website assessment, APK/code static analysis, GitHub Actions deep scans, daily CVE digest and CTF training.
-- **[Home Lab](https://github.com/imlilmehdi/home-lab)** — hands-on networking & Linux lab: MikroTik, KVM/VMware, TrueNAS, Asterisk VoIP and monitoring notes.
-- **[Telegram AI Assistant](https://github.com/imlilmehdi/telegram-ai-assistant)** — sanitized framework of a personal messaging agent concept (private deployment kept private for privacy).
+1. **[MTP Sentinel AI](https://github.com/imlilmehdi/mtp-sentinel-ai)** — Owner-only cybersecurity and software-engineering assistant on Cloudflare Workers and Telegram, with passive website checks, APK/code static analysis, GitHub Actions deep scans, security digests and CTF practice.
+2. **[Home Lab](https://github.com/imlilmehdi/home-lab)** — Sanitized notes from a hands-on MikroTik, Linux, KVM/VMware, TrueNAS and Asterisk lab, including architecture and troubleshooting methods.
+3. **[MTP Encryption Suite](https://github.com/imlilmehdi/mtp-encryption-suite)** — Python file-encryption and key-steganography tool using RSA-4096 + AES-GCM, ChaCha20-Poly1305, AES-CBC and a three-layer onion mode.
+4. **[Telegram AI Assistant](https://github.com/imlilmehdi/telegram-ai-assistant)** — Architecture documentation for a privacy-first, owner-approved Telegram assistant framework on Cloudflare Workers. The private deployment and conversations are not published.
+5. **[MiniMeet](https://github.com/imlilmehdi/minimeet)** — Persian RTL online classroom with Node.js, Express, Socket.IO, PeerJS/WebRTC, SQLite, chat, screen sharing and class-admin controls.
+6. **[Personal Website](https://github.com/imlilmehdi/personal-website)** — Sanitized source of my PHP/MySQL portfolio site, with an admin panel, contact handling and Telegram forwarding.
 
----
+## Engineering approach
 
-<p align="center"><sub>🩵 Turquoise mode · <a href="https://mahditorkamanpari.ir">mahditorkamanpari.ir</a></sub></p>
+- Segment first, expose deliberately, and document the rollback path.
+- Verify with evidence: routes, DNS answers, listening sockets, logs and packet captures.
+- Treat backups as unproven until a restore has been tested.
+- Publish sanitized examples only — never production addresses, credentials or private configurations.
+- Prefer simple, maintainable systems over decorative complexity.
